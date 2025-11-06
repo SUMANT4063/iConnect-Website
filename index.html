@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iConnect Tech | Smart Business Solutions</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+
+  <script>
+    // Fade-in animation for sections
+    window.addEventListener('scroll', () => {
+      document.querySelectorAll('.fade-in').forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          el.style.opacity = '1';
+          el.style.transform = 'translateY(0)';
+        }
+      });
+    });
+  </script>
+</head>
+
+<body style="margin:0; font-family:'Poppins',sans-serif; background-color:#0a0f1a; color:#eaeaea; line-height:1.6;">
+<!-- Fixed Top Bar -->
+<!-- Fixed Top Bar -->
+<!-- Fixed Top Bar -->
+<div style="
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(13,27,42,0.95);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.6);
+  z-index: 1000;
+  overflow-x: auto;
+  white-space: nowrap;
+">
+
+  <!-- Company Logo + Name -->
+  <div style="display: flex; align-items: center; gap: 12px; flex-shrink: 0;">
+    <img src="logo.jpeg"
+         alt="Logo"
+         style="width: 40px; height: 40px;border-radius: 10px;">
+    <span style="font-size: 22px; font-weight: 700; color: #00b4ff;">iConnect Tech</span>
+  </div>
+
+  <!-- Navigation Menu -->
+  <nav style="
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    padding-right: 40px;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none; /* Hides scrollbar in Firefox */
+    -ms-overflow-style: none; /* Hides scrollbar in IE/Edge */
+  ">
+    <!-- Hide scrollbar in Chrome/Safari -->
+    <style>
+      nav::-webkit-scrollbar { display: none; }
+    </style>
+
+    <a href="#home" style="color:#00b4ff; text-decoration:none; font-weight:500;">Home</a>
+    <a href="#about" style="color:#00b4ff; text-decoration:none; font-weight:500;">About</a>
+    <a href="#services" style="color:#00b4ff; text-decoration:none; font-weight:500;">Services</a>
+    <a href="#products" style="color:#00b4ff; text-decoration:none; font-weight:500;">Products</a>
+    <a href="#blog" style="color:#00b4ff; text-decoration:none; font-weight:500;">Blog</a>
+    <a href="#pricing" style="color:#00b4ff; text-decoration:none; font-weight:500;">Pricing</a>
+    <a href="#contact" style="color:#00b4ff; text-decoration:none; font-weight:500;">Contact</a>
+  </nav>
+</div>
+
+
+  <!-- Hero Section -->
+  <header id="home" style="text-align:center; padding-top:120px; padding-bottom:60px;">
+    <h1 style="font-size:46px; color:#ffffff; margin-bottom:10px;">Empowering Businesses with iConnect Tech</h1>
+    <p style="font-size:18px; color:#cfd9e8;">Smart, Secure & Scalable Solutions for the Future</p>
+  </header>
+ <section style="display: flex; align-items: center; justify-content: flex-start; gap: 60px; padding: 60px 8%; flex-wrap: wrap; background-color: #0a0f1a; color: #fff;">
+  
+  <!-- Left Side: Image -->
+  <div style="flex: 1; min-width: 300px; display: flex; justify-content: flex-start;">
+    <img src="main.png" 
+         alt="Team Image"
+         style="width: 60%; max-width: 380px; border-radius: 12px; box-shadow: 0 6px 20px rgba(16, 15, 15, 0.4); margin-left: 30px;">
+  </div>
+
+  <!-- Right Side: Text -->
+  <div style="flex: 1; min-width: 320px;">
+    <h2 style="font-size: 2rem; margin-bottom: 15px; color: #00b4d8;">Innovating with Purpose</h2>
+    <p style="font-size: 1rem; line-height: 1.8; color: #e0e0e0;">
+      At <strong>iConnect Tech</strong>, we believe in transforming ideas into impactful solutions. 
+      Our team specializes in building smart, secure, and scalable digital platforms 
+      that empower businesses to thrive in a connected world. 
+      With innovation at the core of everything we do, 
+      we craft technology that drives progress and simplifies operations.
+    </p>
+  </div>
+
+</section>
+
+
+
+<!-- About -->
+  <section style="display: flex; align-items: center; justify-content: flex-start; gap: 60px; padding: 60px 8%; flex-wrap: wrap; background-color: #0a0f1a; color: #fff;">
+
+  <!-- Left Side: Text -->
+  <div style="flex: 1; min-width: 320px;">
+    <h2 style="font-size: 2rem; margin-bottom: 15px; color: #00b4d8;">About Us</h2>
+    <p style="font-size: 1rem; line-height: 1.8; color: #e0e0e0;">
+      At <strong>iConnect Tech</strong>, our mission is to revolutionize digital transformation through smart and efficient 
+      technology solutions. We combine expertise with innovation to deliver products that help 
+      organizations adapt, scale, and lead in today’s fast-evolving tech landscape.
+      From strategy to implementation, we ensure every project delivers measurable impact.
+    </p>
+  </div>
+
+  <!-- Right Side: Image -->
+  <div style="flex: 1; min-width: 300px; display: flex; justify-content: flex-end;">
+    <img src="about.jpg" 
+         alt="Business Team"
+         style="width: 100%; max-width: 400px; border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.4); margin-right: 30px;">
+  </div>
+
+</section>
+
+
+
+  <!-- Services -->
+  <section id="services" class="fade-in" style="padding:80px 20px; text-align:center; opacity:0; transform:translateY(40px); transition:all 0.8s ease;">
+    <h2 style="font-size:34px; color:#00b4ff;">Our Services</h2>
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:40px; margin-top:40px;">
+      <div style="background-color:#1b263b; border-radius:12px; padding:25px; width:260px;">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=600&q=80" alt="App Dev" style="width:100%; border-radius:10px;">
+        <h3 style="color:#ff6f00;">Powerful Apps</h3>
+        <p>We build fast, secure and scalable web & mobile apps for businesses.</p>
+      </div>
+      <div style="background-color:#1b263b; border-radius:12px; padding:25px; width:260px;">
+        <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=600&q=80" alt="Cloud" style="width:100%; border-radius:10px;">
+        <h3 style="color:#ff6f00;">Cloud Solutions</h3>
+        <p>Seamless connectivity and data security with enterprise-grade cloud.</p>
+      </div>
+      <div style="background-color:#1b263b; border-radius:12px; padding:25px; width:260px;">
+        <img src="https://images.unsplash.com/photo-1521790797524-b2497295b8a0?auto=format&fit=crop&w=600&q=80" alt="Support" style="width:100%; border-radius:10px;">
+        <h3 style="color:#ff6f00;">Efficient Support</h3>
+        <p>Dedicated 24×7 technical support to ensure your systems never sleep.</p>
+      </div>
+       <div style="background-color:#1b263b; border-radius:12px; padding:25px; width:260px;">
+        <img src="money.jpg" alt="Support" style="width:100%; border-radius:10px;">
+        <h3 style="color:#ff6f00;">Money Saving</h3>
+        <p>Reduce costs and enhance efficiency with smart, innovative solutions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="fade-in" style="background-color:#0d1b2a; padding:80px 20px; text-align:center; opacity:0; transform:translateY(40px); transition:all 0.8s ease;">
+    <h2 style="font-size:34px; color:#00b4ff;">Our Products</h2>
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:40px; margin-top:40px;">
+      <div style="background-color:#1b263b; border-radius:12px; padding:25px; width:260px;">
+        <img src="product home page.jpeg" alt="AI Bot" style="width:100%; border-radius:10px;">
+        <h3 style="color:#ff6f00;">Home Screen</h3>
+        <p>Automate customer service with our advanced AI chat and voice bots.</p>
+      </div>
+      <div style="background-color:#1b263b; border-radius:12px; padding:25px; width:260px;">
+        <img src="sales.jpeg" alt="Analytics" style="width:100%; border-radius:10px;">
+        <h3 style="color:#ff6f00;">Sales Bill</h3>
+        <p>Monitor data in real-time with our comprehensive analytics dashboards.</p>
+      </div>
+      <div style="background-color:#1b263b; border-radius:12px; padding:25px; width:260px;">
+        <img src="Purchase.jpeg" alt="Payments" style="width:100%; border-radius:10px;">
+        <h3 style="color:#ff6f00;">Purchase Bill </h3>
+        <p>Instant, secure, and reliable payments for businesses of all scales.</p>
+      </div>
+      <div style="background-color:#1b263b; border-radius:12px; padding:25px; width:260px;">
+        <img src="image.png" alt="Payments" style="width:100%; border-radius:10px;">
+        <h3 style="color:#ff6f00;">Payment Entry</h3>
+        <p>Streamlined, accurate, and effortless transaction tracking for seamless business operations.</p>
+      </div>
+    </div>
+  </section>
+
+<!-- Blog Section -->
+<section id="blog" class="fade-in" style="background-color:#0a0f1a; padding:80px 20px; text-align:center; opacity:0; transform:translateY(40px); transition:all 0.8s ease;">
+  <h2 style="font-size:34px; color:#00b4ff;">Our Blog</h2>
+  <p style="max-width:700px; margin:auto; color:#cfd9e8; font-size:16px; margin-bottom:40px;">
+    Explore the latest insights, trends, and updates from the tech world. Stay informed with expert articles and business success stories powered by iConnect Tech.
+  </p>
+
+  <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:40px; margin-top:20px;">
+    
+    <!-- Blog Card 1 -->
+    <div style="background-color:#1b263b; border-radius:12px; padding:25px; width:300px; text-align:left; position:relative;">
+      <img src="future of cloud.jpg" alt="Tech Trends" style="width:100%; border-radius:10px;">
+      <h3 style="color:#ff6f00; margin-top:15px;">The Future of Cloud Computing</h3>
+      <p class="short-text" style="color:#e0e0e0;">In today’s fast-paced digital era, cloud computing has become the backbone of modern business operations...</p>
+      <p class="full-text" style="color:#e0e0e0; display:none;">
+
+From startups to global enterprises, organizations rely on the cloud for flexibility, scalability, and innovation. But what lies ahead? As technology continues to evolve, the future of cloud computing promises to reshape how we live, work, and connect.
+
+<span style="color:#00b4ff; font-weight:600;">1. Edge Computing Takes Center Stage</span>
+
+While traditional cloud models centralize data processing in large data centers, edge computing brings the cloud closer to users. By processing data near the source — whether it’s a smart device, sensor, or IoT system — edge computing reduces latency and enhances real-time performance.
+This shift will be vital for autonomous vehicles, smart cities, and AI-powered IoT devices, where speed and responsiveness are critical.
+
+<span style="color:#00b4ff; font-weight:600;">2. The Rise of Multi-Cloud and Hybrid Solutions</span>
+
+Organizations are moving away from relying on a single cloud provider. Instead, they’re adopting multi-cloud and hybrid cloud strategies that combine public and private clouds.
+This approach provides greater flexibility, security, and cost optimization — allowing companies to choose the best environment for each workload and minimize downtime or vendor lock-in.
+
+<span style="color:#00b4ff; font-weight:600;">3. Artificial Intelligence and Automation in the Cloud</span>
+
+AI and cloud computing are increasingly intertwined. Cloud platforms now offer AI-as-a-Service (AIaaS), enabling businesses to integrate machine learning models and intelligent automation without building infrastructure from scratch.
+In the near future, we can expect self-managing cloud systems that automatically optimize resources, predict failures, and enhance cybersecurity — improving efficiency across industries.
+
+<span style="color:#00b4ff; font-weight:600;">4. Quantum Computing on the Horizon</span>
+
+Quantum computing, though still in its early stages, holds the potential to revolutionize the cloud landscape. Cloud-based quantum services from major providers like Google, IBM, and Microsoft are already making this technology more accessible.
+In the coming years, quantum-enhanced cloud systems could solve complex problems in seconds — from drug discovery to climate modeling — tasks that would take classical computers decades.
+
+<span style="color:#00b4ff; font-weight:600;">5. Enhanced Security and Data Privacy</span>
+
+As more data moves to the cloud, cybersecurity remains a top priority. Future cloud environments will integrate Zero Trust architectures, advanced encryption, and AI-driven threat detection.
+Additionally, innovations like confidential computing and blockchain-based verification will ensure stronger protection for sensitive information and compliance with global regulations.
+
+<span style="color:#00b4ff; font-weight:600;">6. Sustainable Cloud Computing</span>
+
+With the growing emphasis on sustainability, tech giants are investing in green data centers powered by renewable energy. Future cloud systems will focus on energy efficiency, carbon neutrality, and eco-friendly infrastructure — aligning business innovation with environmental responsibility.
+
+<span style="color:#00b4ff; font-weight:600;">7. Industry-Specific Cloud Platforms</span>
+
+Cloud computing is becoming more specialized. From healthcare clouds ensuring patient data compliance to fintech clouds handling secure transactions, tailored solutions will dominate the next decade. These industry-focused platforms will deliver optimized performance, compliance, and analytics for specific business needs.
+
+<span style="color:#00b4ff; font-weight:600;">Conclusion</span>
+
+The future of cloud computing is not just about storage or scalability — it’s about empowering intelligence, connectivity, and sustainability across every aspect of our digital lives.
+As technology continues to evolve, businesses that embrace the cloud’s next wave of innovation will be best positioned to thrive in an increasingly data-driven world.
+      </p>
+      <a href="#" class="read-more" style="color:#00b4ff; text-decoration:none; font-weight:500;">Read More →</a>
+    </div>
+
+    <!-- Blog Card 2 -->
+    <div style="background-color:#1b263b; border-radius:12px; padding:25px; width:300px; text-align:left; position:relative;">
+      <img src="webapp.jpg" alt="App Development" style="width:100%; border-radius:10px;">
+      <h3 style="color:#ff6f00; margin-top:15px;">Building Smarter Apps for Businesses</h3>
+      <p class="short-text" style="color:#e0e0e0;">Learn key principles behind developing scalable and efficient apps...</p>
+      <p class="full-text" style="color:#e0e0e0; display:none;">
+       In today’s digital-first world, businesses are no longer defined by their products alone — but by the apps that power their operations and customer experiences. From mobile platforms to web solutions, applications are the engines driving modern business success. But in a world of automation, AI, and data-driven decisions, it’s not just about building apps — it’s about building smarter apps.
+
+<span style="color:#00b4ff; font-weight:600;">1. What Are Smarter Apps?</span>
+
+“Smarter apps” go beyond traditional software development. They integrate intelligence, automation, and adaptability to deliver seamless performance and personalized experiences.
+Using technologies like Artificial Intelligence (AI), Machine Learning (ML), Cloud Computing, and Data Analytics, these apps can analyze behavior, automate decisions, and continuously learn — helping businesses stay one step ahead.
+
+<span style="color:#00b4ff; font-weight:600;">2. Why Businesses Need Smarter Apps</span>
+
+Modern businesses face rapidly changing market demands, evolving customer expectations, and a competitive digital landscape. Smart apps address these challenges by offering:
+
+Data-driven decision-making – Apps that provide real-time insights for better strategies.
+
+Automation & efficiency – Reducing manual work and increasing operational speed.
+
+Personalized experiences – Delivering tailored content and services to every user.
+
+Scalability & flexibility – Adapting easily as the business grows.
+
+By leveraging smarter app technologies, businesses can optimize workflows, cut costs, and boost customer satisfaction.
+
+<span style="color:#00b4ff; font-weight:600;">3. Core Technologies Behind Smarter Apps</span>
+
+Smarter apps are built using a powerful combination of technologies, including:
+
+Artificial Intelligence & Machine Learning: For predictive analytics, chatbots, and intelligent recommendations.
+
+Cloud Solutions: To ensure secure data access, scalability, and seamless collaboration.
+
+Internet of Things (IoT): Enabling connected systems that collect and act on real-time data.
+
+Automation & Integration Tools: Streamlining processes and reducing human error.
+
+Data Analytics: Turning raw data into actionable insights that guide business growth.
+
+<span style="color:#00b4ff; font-weight:600;">4. The Benefits of Smart App Development</span>
+
+When businesses invest in building smarter apps, they unlock a new level of digital advantage:
+
+Enhanced productivity through automation and optimized workflows.
+
+Cost efficiency by minimizing redundant tasks and resource waste.
+
+Improved customer engagement through personalization and responsiveness.
+
+Real-time performance monitoring for proactive problem-solving.
+
+Stronger security with intelligent threat detection and adaptive protection.
+
+In essence, smarter apps don’t just perform tasks — they think, adapt, and evolve with your business.
+
+<span style="color:#00b4ff; font-weight:600;">5. Real-World Applications</span>
+
+Smart apps are transforming industries across the board:
+
+Retail: AI-powered recommendation systems and chatbots enhance customer experience.
+
+Healthcare: Predictive analytics help improve patient care and diagnosis accuracy.
+
+Finance: Smart mobile banking apps detect fraud and automate transactions.
+
+Logistics: Intelligent tracking systems optimize routes and supply chain operations.
+
+Every industry can benefit from an intelligent digital ecosystem designed around its unique challenges and opportunities.
+
+<span style="color:#00b4ff; font-weight:600;">6. The Future of Smarter App Development</span>
+
+As technologies like Generative AI, 5G, and Edge Computing evolve, the next generation of smart apps will be even more autonomous and efficient.
+Businesses that embrace these innovations today will be best positioned to lead tomorrow’s digital revolution.
+
+<span style="color:#00b4ff; font-weight:600;">Conclusion</span>
+
+Building smarter apps isn’t just a trend — it’s a strategic necessity. By integrating intelligence, automation, and cloud innovation, businesses can transform how they operate, engage, and grow.
+The future belongs to those who build smarter, think faster, and innovate boldly.
+      </p>
+      <a href="#" class="read-more" style="color:#00b4ff; text-decoration:none; font-weight:500;">Read More →</a>
+    </div>
+
+    <!-- Blog Card 3 -->
+    <div style="background-color:#1b263b; border-radius:12px; padding:25px; width:300px; text-align:left; position:relative;">
+      <img src="bestwebapp.jpg" alt="Web Apps" style="width:100%; border-radius:10px;">
+      <h3 style="color:#ff6f00; margin-top:15px;">Best for Web Startups and Web Apps</h3>
+      <p class="short-text" style="color:#e0e0e0;">In today’s hyper-connected world, web startups are transforming ideas into digital realities...</p>
+      <p class="full-text" style="color:#e0e0e0; display:none;">
+        and web apps are at the heart of that revolution. Whether it’s an e-commerce platform, SaaS solution, or creative tech product, the foundation of a successful startup lies in building smart, scalable, and user-focused web applications.
+
+Let’s explore why web apps are the best choice for startups, and how they shape the future of digital business.
+
+<span style="color:#00b4ff; font-weight:600;">1. Why Web Apps Are Ideal for Startups</span>
+
+Startups thrive on agility, innovation, and speed — and web apps offer exactly that. Unlike traditional software, web apps are accessible from any device through a browser, require no installation, and can scale effortlessly as user demand grows.
+
+Here’s why web apps are a startup’s best friend:
+
+Low Development Cost: Build once, deploy everywhere — saving both time and money.
+
+Instant Updates: Easily roll out new features without forcing users to reinstall.
+
+Cross-Platform Reach: Reach customers on desktops, tablets, and smartphones seamlessly.
+
+Scalability: Effortlessly expand your app as your business grows.
+
+In short, web apps enable startups to launch fast, test ideas, and iterate quickly — key ingredients for success in the competitive tech ecosystem.
+
+<span style="color:#00b4ff; font-weight:600;">2. Core Features Every Startup Web App Needs</span>
+
+A great startup web app goes beyond design — it focuses on performance, usability, and innovation. Here are the essential features to consider:
+
+Responsive Design: A flawless experience on all devices and screen sizes.
+
+Fast Loading Speed: Optimized performance to keep users engaged.
+
+Secure Architecture: Protecting data with encryption and best security practices.
+
+User Analytics: Tracking user behavior to guide business decisions.
+
+Cloud Integration: Ensuring flexibility, backup, and real-time data access.
+
+Building your app with these features ensures it’s ready to scale, secure to operate, and designed for impact.
+
+<span style="color:#00b4ff; font-weight:600;">3. The Power of Cloud for Web Startups</span>
+
+Cloud computing has redefined how startups build and host web applications. With cloud-based infrastructure, startups can deploy apps faster, reduce costs, and adapt to changing workloads.
+Key benefits include:
+
+Flexible resources: Pay only for what you use.
+
+High availability: Keep your app online 24/7 with minimal downtime.
+
+Seamless integration: Connect easily with APIs and third-party tools.
+
+Global accessibility: Reach users anywhere in the world with low latency.
+
+For growing web startups, the cloud isn’t an option — it’s a necessity for success.
+
+<span style="color:#00b4ff; font-weight:600;">4. Technologies Powering Modern Web Apps</span>
+
+The tech stack behind your app determines its performance and future growth. Here are some technologies leading the web startup revolution:
+
+Frontend: React, Vue.js, or Angular for dynamic interfaces.
+
+Backend: Node.js, Django, or Laravel for scalable server-side logic.
+
+Database: MongoDB, PostgreSQL, or Firebase for secure data storage.
+
+Cloud & Hosting: AWS, Google Cloud, or Azure for deployment and scalability.
+
+By combining these technologies, startups can build powerful, fast, and intelligent web apps that keep users engaged and businesses growing.
+
+<span style="color:#00b4ff; font-weight:600;">5. Success Formula: Innovation + Simplicity</span>
+
+The best web apps succeed because they solve problems simply and effectively. Startups should focus on:
+
+User-centric design: Make every feature purposeful and easy to use.
+
+Continuous improvement: Use feedback and analytics to refine your app.
+
+Smart automation: Save time with AI-driven workflows and analytics.
+
+A simple, smart, and scalable app not only attracts users — it retains them.
+
+<span style="color:#00b4ff; font-weight:600;">6. The Future of Web Startups</span>
+
+The future is bright for web startups. With advancements like AI integration, Progressive Web Apps (PWAs), and low-code development, launching and scaling has never been easier.
+Tomorrow’s successful startups will be those that embrace innovation early and use web technology to deliver real value.
+
+<span style="color:#00b4ff; font-weight:600;">Conclusion</span>
+
+Web startups and web apps are shaping the next wave of digital transformation. By combining intelligent design, cloud technology, and innovation, businesses can build powerful solutions that grow effortlessly with demand.
+
+Whether you’re launching a new idea or scaling your digital business, investing in the right web app strategy is the smartest way to stay ahead.
+      <a href="#" class="read-more" style="color:#00b4ff; text-decoration:none; font-weight:500;">Read More →</a>
+    </div>
+
+  </div>
+</section>
+
+<script>
+  // Expand and collapse "Read More" content
+  document.querySelectorAll('.read-more').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      const card = e.target.closest('div');
+      const shortText = card.querySelector('.short-text');
+      const fullText = card.querySelector('.full-text');
+
+      if (fullText.style.display === 'none') {
+        fullText.style.display = 'block';
+        shortText.style.display = 'none';
+        e.target.textContent = 'Read Less ↑';
+      } else {
+        fullText.style.display = 'none';
+        shortText.style.display = 'block';
+        e.target.textContent = 'Read More →';
+      }
+    });
+  });
+</script>
+
+
+
+  <!-- Pricing -->
+  <section id="pricing" class="fade-in" style="padding:80px 20px; text-align:center; opacity:0; transform:translateY(40px); transition:all 0.8s ease;">
+    <h2 style="font-size:34px; color:#00b4ff;">Pricing Plans</h2>
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:40px; margin-top:40px;">
+      <div style="background-color:#1b263b; border-radius:10px; padding:35px; width:260px;">
+        <h3 style="color:#00b4ff;">Starter</h3>
+        <p style="font-size:28px;">$29<span style="font-size:14px; color:#aaa;">/month</span></p>
+        <p>Basic tools to get your business started online.</p>
+        <button style="background-color:#aaa; border-radius:10px; padding:15px; width:100px;">Buy</button>
+      </div>
+      <div style="background-color:#1b263b; border-radius:10px; padding:35px; width:260px;">
+        <h3 style="color:#00b4ff;">Professional</h3>
+        <p style="font-size:28px;">$59<span style="font-size:14px; color:#aaa;">/month</span></p>
+        <p>Ideal for small and medium-sized businesses.</p>
+        <button style="background-color:#aaa; border-radius:10px; padding:15px; width:100px;">Buy</button>
+      </div>
+      <div style="background-color:#1b263b; border-radius:10px; padding:35px; width:260px;">
+        <h3 style="color:#00b4ff;">Enterprise</h3>
+        <p style="font-size:28px;">$99<span style="font-size:14px; color:#aaa;">/month</span></p>
+        <p>Custom enterprise solutions with full support.</p>
+        <button style="background-color:#aaa; border-radius:10px; padding:15px; width:100px;">Buy</button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Contact -->
+<!-- Contact -->
+<section id="contact" class="fade-in" style="padding:80px 20px; text-align:center; opacity:0; transform:translateY(40px); transition:all 0.8s ease;">
+  <h2 style="font-size:34px; color:#00b4ff;">Contact Us</h2>
+  
+  <!-- Contact Form -->
+  <form style="max-width:500px; margin:auto; display:flex; flex-direction:column; gap:15px;">
+    <input type="text" placeholder="Full Name" style="padding:12px; border:none; border-radius:6px; background-color:#1b263b; color:white;">
+    <input type="email" placeholder="Email Address" style="padding:12px; border:none; border-radius:6px; background-color:#1b263b; color:white;">
+    <textarea placeholder="Your Message" rows="4" style="padding:12px; border:none; border-radius:6px; background-color:#1b263b; color:white;"></textarea>
+    <button type="submit" style="background-color:#ff6f00; color:white; border:none; border-radius:6px; padding:12px; font-size:16px; cursor:pointer;">Send Message</button>
+  </form>
+
+  <!-- Social Media -->
+  <div style="margin-top:50px; text-align:center;">
+    <h3 style="color:#00b4ff; margin-bottom:20px;">Follow Us</h3>
+
+    <div style="display:flex; justify-content:center; gap:25px; flex-wrap:wrap;">
+      <!-- GitHub -->
+      <a href="https://github.com/" target="_blank" title="GitHub"
+         style="background-color:#1b263b; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:30px; text-decoration:none; transition:0.3s;">
+        <i class="devicon-github-original"></i>
+      </a>
+
+      <!-- Twitter -->
+      <a href="https://twitter.com/" target="_blank" title="Twitter"
+         style="background-color:#1b263b; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:30px; text-decoration:none; transition:0.3s;">
+        <i class="devicon-twitter-original"></i>
+      </a>
+
+      <!-- LinkedIn -->
+      <a href="https://linkedin.com/" target="_blank" title="LinkedIn"
+         style="background-color:#1b263b; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:30px; text-decoration:none; transition:0.3s;">
+        <i class="devicon-linkedin-plain"></i>
+      </a>
+
+      <!-- Facebook -->
+      <a href="https://facebook.com/" target="_blank" title="Facebook"
+         style="background-color:#1b263b; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:30px; text-decoration:none; transition:0.3s;">
+        <i class="devicon-facebook-plain"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- Contact Info -->
+  <div style="margin-top:40px; color:white; font-size:18px;">
+    <p style="margin:10px 0;">
+      📞 <span style="color:#00b4ff;">+91 98765 43210</span>
+      . 📧 <span style="color:#00b4ff;">contact@yourdomain.com</span>
+    </p>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer style="background-color:#0d1b2a; color:#aaa; text-align:center; padding:20px;">
+    <p>© 2025 iConnect Tech. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
